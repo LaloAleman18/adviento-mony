@@ -459,6 +459,7 @@ const PREVIEW = URL_PARAMS.has('preview');
 if (URL_PARAMS.has('reset')) {
   try { localStorage.removeItem(CONFIG.storageKey); } catch (_) {}
   URL_PARAMS.delete('reset');
+  URL_PARAMS.delete('preview');
   const rest = URL_PARAMS.toString();
   location.replace(location.pathname + (rest ? `?${rest}` : ''));
 }
