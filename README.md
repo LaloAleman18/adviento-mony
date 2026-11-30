@@ -61,6 +61,14 @@ http://localhost:8000/?preview=1
 
 Esto desbloquea los 24 días sin cambiar la fecha ni borrar tu progreso. **Quítalo cuando se lo des a Mony** para que el desbloqueo por fecha real funcione.
 
+Si ya abriste las 24 sorpresas con `?preview=1`, siguen marcadas como abiertas aunque quites el parámetro (el progreso se guarda en el navegador). Para empezar de cero, entra una vez a:
+
+```
+https://laloaleman18.github.io/adviento-mony/?reset=1
+```
+
+Eso borra tu progreso y te devuelve a la URL limpia. Hazlo **solo en tu navegador**, nunca en el de ella.
+
 ---
 
 ## ¿Cómo se desbloquean los regalos?

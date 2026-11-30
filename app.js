@@ -452,7 +452,17 @@ const LIKES = [
 /* ------------------------------------------------------------
    Estado y utilidades
    ------------------------------------------------------------ */
-const PREVIEW = new URLSearchParams(location.search).has('preview');
+const URL_PARAMS = new URLSearchParams(location.search);
+const PREVIEW = URL_PARAMS.has('preview');
+
+/* Modo prueba: ?reset=1 borra el progreso guardado y vuelve a la URL limpia */
+if (URL_PARAMS.has('reset')) {
+  try { localStorage.removeItem(CONFIG.storageKey); } catch (_) {}
+  URL_PARAMS.delete('reset');
+  const rest = URL_PARAMS.toString();
+  location.replace(location.pathname + (rest ? `?${rest}` : ''));
+}
+
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
