@@ -764,6 +764,12 @@ function updateNotifyButton() {
   $('#notify-icon').textContent = on ? '🔔' : '🔕';
 }
 
+function showIosTip() {
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isIOS) $('#ios-tip').hidden = false;
+}
+
 async function showReminder(test = false) {
   const title = test ? '¡Recordatorio funcionando! 💗' : 'Tu sorpresa de hoy te espera 💗';
   const body = test
@@ -901,6 +907,7 @@ renderLetter();
 renderStatus();
 updateSoundButton();
 updateNotifyButton();
+showIosTip();
 buildAmbient();
 
 updateLiveCountdown();

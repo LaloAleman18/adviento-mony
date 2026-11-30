@@ -1,5 +1,5 @@
 /* Service worker: guarda todo para que funcione sin internet */
-const CACHE = 'adviento-mony-v3';
+const CACHE = 'adviento-mony-v4';
 const ASSETS = [
   './',
   './index.html',
