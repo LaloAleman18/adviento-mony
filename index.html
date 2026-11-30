@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff6f91" />
+  <meta name="description" content="Un calendario de adviento interactivo hecho con amor para Mony. 24 sorpresas, 24 razones para decirte te amoo." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>El adviento de Mony · Hecho con amor 💗</title>
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- Ambiente animado: pétalos, destellos y corazones -->
+  <div class="ambient" id="ambient" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" data-go="inicio" aria-label="Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 20.5S3.5 15.4 3.5 9.3A4.8 4.8 0 0 1 12 6.7a4.8 4.8 0 0 1 8.5 2.6c0 6.1-8.5 11.2-8.5 11.2Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-text">para Mony <span class="brand-heart">♥</span></span>
+      </button>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <button class="nav-btn is-active" data-go="inicio">Inicio</button>
+        <button class="nav-btn" data-go="calendario">Calendario</button>
+        <button class="nav-btn" data-go="coleccion">Colección</button>
+        <button class="nav-btn" data-go="carta">Carta</button>
+        <button class="nav-btn" data-go="nosotros">Nosotros</button>
+      </nav>
+
+      <div class="top-actions">
+        <button class="icon-btn" id="sound-toggle" aria-label="Activar sonido" title="Sonido">
+          <span id="sound-icon" aria-hidden="true">♪</span>
+        </button>
+        <button class="install-btn" id="install-btn" hidden>Instalar app</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ================= INICIO ================= -->
+      <section class="view is-active" id="view-inicio" aria-labelledby="hero-title">
+        <div class="hero">
+          <div class="hero-aura" aria-hidden="true"></div>
+          <p class="eyebrow">24 DÍAS · 24 SORPRESAS · 1 GRAN AMOR</p>
+          <h1 class="hero-title" id="hero-title">El adviento<br /><span>de Mony</span></h1>
+          <div class="hero-heart" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21S2.7 15.2 2.7 8.9A5.1 5.1 0 0 1 12 6.1a5.1 5.1 0 0 1 9.3 2.8C21.3 15.2 12 21 12 21Z" fill="currentColor"/></svg>
+          </div>
+          <p class="hero-copy">
+            Hice esto para ti, mi niña linda. Cada día de diciembre se abre una sorpresa
+            nueva: cosas que te encantan, recuerdos nuestros y muchas formas de decirte
+            <strong>te amoo</strong>. 💗
+          </p>
+          <button class="btn-primary" data-go="calendario">
+            Abrir mi calendario <span aria-hidden="true">→</span>
+          </button>
+          <p class="hero-hint">Las sorpresas se desbloquean cada día a las 00:00 · Solo para ti</p>
+        </div>
+
+        <div class="countdowns" aria-label="Fechas especiales">
+          <article class="count-card">
+            <span class="count-icon" aria-hidden="true">♥</span>
+            <span class="count-label">Juntos desde</span>
+            <strong class="count-value" id="count-together">—</strong>
+            <span class="count-detail">27 de abril de 2026 · el día que fuimos novios</span>
+          </article>
+          <article class="count-card">
+            <span class="count-icon" aria-hidden="true">🎂</span>
+            <span class="count-label">Tu cumple</span>
+            <strong class="count-value" id="count-birthday">—</strong>
+            <span class="count-detail">11 de junio · mi persona favorita cumple años</span>
+          </article>
+          <article class="count-card">
+            <span class="count-icon" aria-hidden="true">🎁</span>
+            <span class="count-label">Primera sorpresa</span>
+            <strong class="count-value" id="count-first">—</strong>
+            <span class="count-detail">1 de diciembre · empieza el adviento</span>
+          </article>
+        </div>
+
+        <div class="likes-strip" aria-label="Cosas que le encantan a Mony">
+          <span class="likes-label">Este calendario sabe a...</span>
+          <div class="likes-chips" id="likes-chips"></div>
+        </div>
+
+        <button class="letter-teaser" data-go="carta">
+          <span aria-hidden="true">💌</span>
+          <span>También te escribí una carta. Ábrela cuando quieras llorar de bonito.</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </section>
+
+      <!-- ================= CALENDARIO ================= -->
+      <section class="view" id="view-calendario" aria-labelledby="cal-title">
+        <div class="section-head">
+          <p class="eyebrow">DEL 1 AL 24 DE DICIEMBRE</p>
+          <h2 id="cal-title">Tus 24 sorpresas 🎁</h2>
+          <p class="section-sub" id="calendar-status">Preparando tus regalos...</p>
+        </div>
+
+        <div class="progress-wrap" aria-label="Progreso del calendario">
+          <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+          <span class="progress-text" id="progress-text">0 / 24 abiertas</span>
+        </div>
+
+        <div class="calendar-grid" id="calendar-grid"></div>
+
+        <p class="calendar-footnote" id="calendar-footnote"></p>
+      </section>
+
+      <!-- ================= COLECCIÓN ================= -->
+      <section class="view" id="view-coleccion" aria-labelledby="col-title">
+        <div class="section-head">
+          <p class="eyebrow">TU MUSEO DE COSAS LINDAS</p>
+          <h2 id="col-title">Colección de Mony 🏵️</h2>
+          <p class="section-sub">Cada sorpresa que abras se guarda aquí para siempre.</p>
+        </div>
+        <div class="collection-grid" id="collection-grid"></div>
+      </section>
+
+      <!-- ================= CARTA ================= -->
+      <section class="view" id="view-carta" aria-labelledby="letter-title">
+        <div class="section-head">
+          <p class="eyebrow">ESCRITA PARA TI, MI NOBIA</p>
+          <h2 id="letter-title">Una carta para ti 💌</h2>
+          <p class="section-sub">No la escribí para que la leyeras rápido. Léela despacio.</p>
+        </div>
+        <article class="letter-paper">
+          <div class="letter-paper-inner" id="letter-body"></div>
+          <div class="letter-stamp" aria-hidden="true">♥</div>
+        </article>
+      </section>
+
+      <!-- ================= NOSOTROS ================= -->
+      <section class="view" id="view-nosotros" aria-labelledby="us-title">
+        <div class="section-head">
+          <p class="eyebrow">NUESTRA HISTORIA, EN POQUITAS LÍNEAS</p>
+          <h2 id="us-title">Nosotros 🥹</h2>
+          <p class="section-sub">Porque todo lo lindo empieza con un "nosotros".</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-date">27 · ABR · 2026</span>
+            <h3>El mejor día</h3>
+            <p>Un lunes cualquiera se volvió mi día favorito: te volviste mi novia, mi nobiecita, mi todo.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-date">11 · JUN</span>
+            <h3>Tu cumpleaños</h3>
+            <p>El día en que el mundo recibió a la persona más linda que conozco. Y yo tuve la suerte de estar ahí.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-date">1 – 24 · DIC</span>
+            <h3>Este adviento</h3>
+            <p>Veinticuatro días para recordarte lo mucho que te quiero. Uno por uno, sin saltarte ninguno.</p>
+          </article>
+        </div>
+
+        <div class="us-card">
+          <h3>Las cosas que hacen que seas tú ✨</h3>
+          <p class="us-card-sub">Las puse todas aquí para que sepas que te escucho, hasta cuando dices "jsksjw".</p>
+          <div class="likes-chips" id="us-chips"></div>
+        </div>
+
+        <div class="final-note">
+          <span aria-hidden="true">🐷</span>
+          <p>Y si algo se me olvidó, dímelo y lo agrego. A tu lado hasta los cerditos se vuelven mi animal favorito.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Hecho a mano (y con mucho amor) para <strong>Mony</strong> · <span id="footer-count">0</span>/24 sorpresas abiertas</p>
+      <p class="footer-small">Te amoo. En serio. 💗</p>
+    </footer>
+  </div>
+
+  <!-- Modal de sorpresa -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="document">
+      <button class="modal-close" data-close aria-label="Cerrar sorpresa">×</button>
+      <div class="modal-art" id="modal-art" aria-hidden="true"></div>
+      <p class="modal-kicker" id="modal-kicker">SORPRESA</p>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <span class="modal-coupon" id="modal-coupon"></span>
+      <p class="modal-message" id="modal-message"></p>
+      <div class="modal-actions">
+        <a class="btn-song" id="modal-song" target="_blank" rel="noopener" hidden>♫ Escuchar juntos</a>
+        <button class="btn-primary" data-close>Guardar y seguir 💗</button>
+        <button class="btn-ghost" id="modal-next">Ver la siguiente →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

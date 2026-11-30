@@ -1,0 +1,27 @@
+{
+  "name": "El adviento de Mony",
+  "short_name": "Adviento Mony",
+  "description": "24 sorpresas interactivas hechas con amor para Mony.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff7fa",
+  "theme_color": "#ff6f91",
+  "lang": "es-MX",
+  "categories": ["entertainment", "lifestyle"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+# El adviento de Mony 💗
+
+Un calendario de adviento interactivo, romántico y juguetón: **24 sorpresas** que se desbloquean del 1 al 24 de diciembre. Web, celular y PWA instalable, con arte SVG animado hecho a mano, sonido, confeti, colección de sellos, carta y línea de tiempo.
+
+Todo funciona **sin internet** después de la primera carga.
+
+---
+
+## Cómo verlo
+
+### Opción fácil (computadora)
+Abre `index.html` con doble clic (Chrome o Edge). Funciona de inmediato; solo la instalación/offline necesita un servidor.
+
+### Opción recomendada (celular + PWA real)
+Los service workers requieren `http://` o `https://` (no `file://`). Elige una:
+
+**A) Servidor local en tu computadora**
+```bash
+python -m http.server 8000
+```
+Entra desde tu celular (misma red Wi-Fi) a `http://TU-IP:8000`.
+
+**B) Subirlo a internet (gratis)**
+- Arrastra esta carpeta a [Netlify Drop](https://app.netlify.com/drop), o
+- Crea un repo en GitHub y activa GitHub Pages.
+
+Con HTTPS ya podrás instalarlo:
+
+- **Android / Chrome:** menú ⋮ → *Instalar aplicación* (o el botón “Instalar app” arriba).
+- **iPhone / Safari:** botón Compartir → *Agregar a pantalla de inicio*.
+
+---
+
+## Ver todas las sorpresas ahora mismo (para probar)
+
+Agrega `?preview=1` al final de la dirección:
+
+```
+index.html?preview=1
+http://localhost:8000/?preview=1
+```
+
+Esto desbloquea los 24 días sin cambiar la fecha ni borrar tu progreso. **Quítalo cuando se lo des a Mony** para que el desbloqueo por fecha real funcione.
+
+---
+
+## Lo que incluye
+
+- 🌸 **24 regalos** con ilustraciones SVG animadas: rosas, takis, tacos, uvas verdes, cajeta latte, girasoles, cerditos, The Office, lilis, luna de Zoe, dulces, aguachile, cocadas, fuze tea, paletas de pollito, Kirby, chips, la fecha del 27 de abril, apodos, “te amoo” y un gran final.
+- 🔒 **Desbloqueo por fecha real**: el día N se abre el N de diciembre a las 00:00 (hora local).
+- 💾 **Progreso guardado**: los regalos abiertos se recuerdan en este dispositivo.
+- 🎟️ **Colección**: 24 sellos coleccionables que se van llenando.
+- 💌 **Carta personal** con todos sus gustos y apodos.
+- 🥹 **Nosotros**: línea de tiempo (27 abril, 11 junio, adviento) y chips de cosas que le encantan.
+- 🔊 **Sonido opcional**: campanitas generadas con Web Audio (sin archivos de audio).
+- ✨ **Confeti, pétalos flotantes, corazones y destellos**.
+- 📱 **Responsive** y accesible (teclado, `prefers-reduced-motion`, etiquetas ARIA).
+- 📴 **Offline** gracias al service worker.
+
+---
+
+## Personalizar
+
+Todo lo editable está al inicio de `app.js`:
+
+- `CONFIG.herName` → el nombre (por defecto “Mony”).
+- `CONFIG.yourName` → **pon tu nombre** para la firma de la carta.
+- `CONFIG.nicknames` → los apodos.
+- `GIFTS` → título, mensaje y cupón de cada día.
+- `LIKES` → los chips de cosas que le gustan.
+
+Los colores y fuentes están en `:root` al inicio de `styles.css`.
+
+Si cambias los textos, sube el número de versión del caché en `sw.js` (por ejemplo `v2` → `v3`) para que se vean los cambios en dispositivos que ya lo visitaron.
+
+Las canciones se activan pegando los links en `CONFIG.songs` de `app.js`; aparece un botón “♫ Escuchar juntos” en los días 4 y 13.
+
+---
+
+## Estructura
+
+```
+index.html            Estructura de las 5 vistas + modal
+styles.css            Diseño, animaciones y responsive
+app.js                Ilustraciones SVG, 24 regalos y lógica
+manifest.webmanifest  Datos de instalación de la PWA
+sw.js                 Caché offline
+icons/                Iconos 192 y 512
+tools/make_icons.py   Generador de iconos (opcional)
+```
+
+Hecho con amor para Mony. **Te amoo.** 💗
