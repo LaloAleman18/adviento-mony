@@ -80,15 +80,18 @@ const ART = {
   </svg>`,
 
   latte: `<svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
-    <path d="M62 52h76l-9 92H71Z" fill="#fff" stroke="#e9cfd9" stroke-width="3"/>
-    <path d="M66 78h68l-4 40H70Z" fill="#c98a51"/>
-    <path d="M62 52h76l-2 16H64Z" fill="#f3e2cf"/>
-    <path d="M70 50c-4-10 8-14 4-24M96 50c-4-10 8-14 4-24M122 50c-4-10 8-14 4-24" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"/>
-    <path d="M138 60l24-30" stroke="#e63946" stroke-width="7" stroke-linecap="round"/>
-    <path d="M60 46q20-12 40 0t40 0q-2 10-20 10H80q-18 0-20-10Z" fill="#fff" stroke="#f0dce4" stroke-width="2"/>
-    <text x="100" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#fff">CAJETA</text>
-    <text x="100" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#fff">LATTE</text>
-    <g transform="translate(100,150)"><path d="M0 -6 Q1 -1 6 0 Q1 1 0 6 Q-1 1 -6 0 Q-1 -1 0 -6Z" fill="#ffd23f"/></g>
+    <path d="M60 52h80l-11 96H71Z" fill="#fff" stroke="#e9cfd9" stroke-width="3"/>
+    <path d="M65 80h70l-6 44H71Z" fill="#c98a51"/>
+    <path d="M60 52h80l-3 18H63Z" fill="#f3e2cf"/>
+    <path d="M68 48q-6-14 8-18 12-3 12 12" fill="#fff" stroke="#f0dce4" stroke-width="2"/>
+    <path d="M84 44q-4-16 11-18 13-1 12 15" fill="#fff"/>
+    <path d="M104 44q-2-16 12-15 12 2 11 17" fill="#fff"/>
+    <path d="M138 58l24-30" stroke="#e63946" stroke-width="8" stroke-linecap="round"/>
+    <path d="M60 48q20-12 40 0t40 0q-2 12-20 12H80q-18 0-20-12Z" fill="#fff" stroke="#f0dce4" stroke-width="2"/>
+    <text x="100" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#fff">CAJETA</text>
+    <text x="100" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#fff">LATTE</text>
+    <text x="100" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#fff">AVENA</text>
+    <g transform="translate(166,128)"><path d="M0 -8 Q1 -1 8 0 Q1 1 0 8 Q-1 1 -8 0 Q-1 -1 0 -8Z" fill="#ffd23f"/></g>
   </svg>`,
 
   sunflower: `<svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
@@ -143,10 +146,33 @@ const ART = {
   </svg>`,
 
   tacos: `<svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
-    <g transform="translate(42,58) rotate(-10)"><path d="M-38 30a38 38 0 0 1 76 0Z" fill="#f2c14e"/><path d="M-32 28a32 32 0 0 1 64 0Z" fill="#fff0b8"/><path d="M-26 24a26 26 0 0 1 52 0Z" fill="#8bc34a"/><circle cx="-8" cy="14" r="6" fill="#e63946"/><circle cx="10" cy="18" r="5" fill="#e63946"/><circle cx="0" cy="6" r="5" fill="#b71c2e"/></g>
-    <g transform="translate(100,48)"><path d="M-38 30a38 38 0 0 1 76 0Z" fill="#f2c14e"/><path d="M-32 28a32 32 0 0 1 64 0Z" fill="#fff0b8"/><path d="M-26 24a26 26 0 0 1 52 0Z" fill="#8bc34a"/><circle cx="-10" cy="14" r="6" fill="#e63946"/><circle cx="12" cy="16" r="5" fill="#e63946"/></g>
-    <g transform="translate(158,58) rotate(10)"><path d="M-38 30a38 38 0 0 1 76 0Z" fill="#f2c14e"/><path d="M-32 28a32 32 0 0 1 64 0Z" fill="#fff0b8"/><path d="M-26 24a26 26 0 0 1 52 0Z" fill="#8bc34a"/><circle cx="-6" cy="14" r="6" fill="#e63946"/><circle cx="12" cy="18" r="5" fill="#e63946"/></g>
-    <g transform="translate(100,140)"><path d="M0 -8 Q1 -1 8 0 Q1 1 0 8 Q-1 1 -8 0 Q-1 -1 0 -8Z" fill="#ffd23f"/></g>
+    <ellipse cx="100" cy="134" rx="78" ry="13" fill="#f3e7ef"/>
+    <ellipse cx="100" cy="131" rx="68" ry="10" fill="#fff" stroke="#e8d3dc" stroke-width="2"/>
+    <g transform="translate(44,62) rotate(-9)">
+      <path d="M-38 32a38 38 0 0 1 76 0Z" fill="#eab83f" stroke="#d19a2b" stroke-width="2"/>
+      <path d="M-33 29a33 33 0 0 1 66 0Z" fill="#fff0b8"/>
+      <path d="M-29 27a29 29 0 0 1 58 0Z" fill="#7cb342"/>
+      <path d="M-24 25a24 24 0 0 1 48 0Z" fill="#a1887f"/>
+      <circle cx="-12" cy="14" r="6" fill="#e63946"/><circle cx="9" cy="17" r="5" fill="#e63946"/>
+      <path d="M-6 6q6-5 12 0" stroke="#fff8e1" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(100,50)">
+      <path d="M-38 32a38 38 0 0 1 76 0Z" fill="#eab83f" stroke="#d19a2b" stroke-width="2"/>
+      <path d="M-33 29a33 33 0 0 1 66 0Z" fill="#fff0b8"/>
+      <path d="M-29 27a29 29 0 0 1 58 0Z" fill="#7cb342"/>
+      <path d="M-24 25a24 24 0 0 1 48 0Z" fill="#a1887f"/>
+      <circle cx="-14" cy="14" r="6" fill="#e63946"/><circle cx="11" cy="16" r="5" fill="#e63946"/>
+      <path d="M-4 5q6-5 12 0" stroke="#fff8e1" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(156,62) rotate(9)">
+      <path d="M-38 32a38 38 0 0 1 76 0Z" fill="#eab83f" stroke="#d19a2b" stroke-width="2"/>
+      <path d="M-33 29a33 33 0 0 1 66 0Z" fill="#fff0b8"/>
+      <path d="M-29 27a29 29 0 0 1 58 0Z" fill="#7cb342"/>
+      <path d="M-24 25a24 24 0 0 1 48 0Z" fill="#a1887f"/>
+      <circle cx="-9" cy="14" r="6" fill="#e63946"/><circle cx="12" cy="17" r="5" fill="#e63946"/>
+      <path d="M-8 6q6-5 12 0" stroke="#fff8e1" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(100,148)"><path d="M0 -7 Q1 -1 7 0 Q1 1 0 7 Q-1 1 -7 0 Q-1 -1 0 -7Z" fill="#ffd23f"/></g>
   </svg>`,
 
   cake: `<svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
@@ -204,10 +230,23 @@ const ART = {
   </svg>`,
 
   cocada: `<svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
-    <ellipse cx="100" cy="134" rx="74" ry="16" fill="#f3e7ef"/>
-    <g transform="translate(66,92)"><path d="M-30 18a30 30 0 0 1 60 0Z" fill="#fff" stroke="#e7d9df" stroke-width="2"/><path d="M-24 14a24 24 0 0 1 48 0Z" fill="#fdf6f8"/><g fill="#e7d9df"><circle cx="-12" cy="4" r="1.6"/><circle cx="6" cy="2" r="1.6"/><circle cx="16" cy="10" r="1.6"/></g></g>
-    <g transform="translate(134,94)"><path d="M-28 18a28 28 0 0 1 56 0Z" fill="#fff" stroke="#e7d9df" stroke-width="2"/><path d="M-22 14a22 22 0 0 1 44 0Z" fill="#fdf6f8"/><g fill="#e7d9df"><circle cx="-10" cy="5" r="1.6"/><circle cx="8" cy="3" r="1.6"/></g></g>
-    <g transform="translate(100,48)"><ellipse cx="-22" cy="0" rx="24" ry="22" fill="#d9b98a"/><ellipse cx="22" cy="0" rx="24" ry="22" fill="#d9b98a"/><path d="M-44 0q22 18 44 0" stroke="#c49b68" stroke-width="3" fill="none"/></g>
+    <ellipse cx="100" cy="132" rx="76" ry="14" fill="#f3e7ef"/>
+    <ellipse cx="100" cy="129" rx="66" ry="10" fill="#fff" stroke="#eadde3" stroke-width="2"/>
+    <g transform="translate(58,96)">
+      <path d="M-26 18a26 26 0 0 1 52 0Z" fill="#fffdfb" stroke="#e7d9df" stroke-width="2"/>
+      <path d="M-20 16a20 20 0 0 1 40 0Z" fill="#fff" opacity=".85"/>
+      <g fill="#dfd0d6"><circle cx="-12" cy="4" r="1.8"/><circle cx="4" cy="1" r="1.8"/><circle cx="14" cy="8" r="1.8"/></g>
+    </g>
+    <g transform="translate(100,84)">
+      <path d="M-32 22a32 32 0 0 1 64 0Z" fill="#fffdfb" stroke="#e7d9df" stroke-width="2"/>
+      <path d="M-25 19a25 25 0 0 1 50 0Z" fill="#fff" opacity=".85"/>
+      <g fill="#dfd0d6"><circle cx="-15" cy="4" r="2"/><circle cx="2" cy="0" r="2"/><circle cx="18" cy="9" r="2"/></g>
+    </g>
+    <g transform="translate(142,96)">
+      <path d="M-26 18a26 26 0 0 1 52 0Z" fill="#fffdfb" stroke="#e7d9df" stroke-width="2"/>
+      <path d="M-20 16a20 20 0 0 1 40 0Z" fill="#fff" opacity=".85"/>
+      <g fill="#dfd0d6"><circle cx="-12" cy="4" r="1.8"/><circle cx="4" cy="1" r="1.8"/><circle cx="14" cy="8" r="1.8"/></g>
+    </g>
     <g transform="translate(100,150)"><path d="M0 -6 Q1 -1 6 0 Q1 1 0 6 Q-1 1 -6 0 Q-1 -1 0 -6Z" fill="#ffd23f"/></g>
   </svg>`,
 
@@ -222,15 +261,34 @@ const ART = {
   </svg>`,
 
   chick: `<svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
-    <path d="M100 104v52" stroke="#b98a5a" stroke-width="5" stroke-linecap="round"/>
-    <path d="M62 82a38 38 0 0 1 76 0v34a38 38 0 0 1-76 0Z" fill="#ffd23f"/>
-    <path d="M62 82a38 38 0 0 1 76 0" fill="#ffe27a"/>
-    <circle cx="84" cy="94" r="5" fill="#4a2337"/><circle cx="116" cy="94" r="5" fill="#4a2337"/>
-    <circle cx="82" cy="92" r="1.8" fill="#fff"/><circle cx="114" cy="92" r="1.8" fill="#fff"/>
-    <path d="M100 104l-8 8h16Z" fill="#ff8a3d"/>
-    <ellipse cx="62" cy="100" rx="6" ry="4" fill="#ffb347"/><ellipse cx="138" cy="100" rx="6" ry="4" fill="#ffb347"/>
-    <path d="M100 40q-8-12 0-20 8 8 0 20Z" fill="#ffb347"/>
-    <g transform="translate(100,150)"><path d="M0 -6 Q1 -1 6 0 Q1 1 0 6 Q-1 1 -6 0 Q-1 -1 0 -6Z" fill="#fff"/></g>
+    <g transform="rotate(-9 70 85)">
+      <rect x="20" y="26" width="98" height="116" rx="7" fill="#fffdf8" stroke="#ded6d2" stroke-width="2"/>
+      <text x="69" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="800" fill="#e63946">POPS PALETAS</text>
+      <text x="69" y="74" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#c9184a" transform="rotate(-6 69 74)">Polito</text>
+      <text x="69" y="93" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#c9184a" transform="rotate(-6 69 93)">Asado</text>
+      <g transform="translate(69,113) scale(.55)">
+        <ellipse cx="0" cy="6" rx="20" ry="14" fill="#d2611f"/>
+        <circle cx="14" cy="-6" r="10" fill="#d2611f"/>
+        <path d="M23-6l11 4-11 4Z" fill="#f2c14e"/>
+        <circle cx="17" cy="-9" r="1.8" fill="#3d1a0b"/>
+        <path d="M-18 2q-12-8-6-16 7 3 10 10Z" fill="#b44a16"/>
+      </g>
+      <g stroke="#5a504c" stroke-width="1.4">
+        <path d="M104 102v26M108 102v26M112 102v26M116 102v26M120 102v26"/>
+      </g>
+      <g stroke="#c7bdb8" stroke-width="2"><path d="M36 132h56M36 138h44"/></g>
+    </g>
+    <path d="M153 84v68" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+    <path d="M153 84v68" stroke="#d7cfc9" stroke-width="2.5" stroke-linecap="round"/>
+    <g transform="translate(153,62)">
+      <path d="M-27 12c-12-4-18-16-12-27 4-8 13-11 20-7 3-11 14-16 23-10 8 5 10 14 5 21 11 1 17 11 12 20-5 9-17 12-28 9-8-2-15-3-20-6Z" fill="#d2611f"/>
+      <path d="M-22 2c-6-8 0-18 9-18 6 0 10 4 12 9" stroke="#ef9a52" stroke-width="5" fill="none" stroke-linecap="round" opacity=".75"/>
+      <circle cx="16" cy="-17" r="10" fill="#d2611f"/>
+      <path d="M25-18l11 4-11 5Z" fill="#f2c14e"/>
+      <circle cx="19" cy="-20" r="2" fill="#3d1a0b"/>
+      <path d="M-25-4q-15-9-9-21 9 4 13 13Z" fill="#b44a16"/>
+      <path d="M-8 14q14 5 26 0" stroke="#a94412" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
   </svg>`,
 
   kirby: `<svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
@@ -246,13 +304,15 @@ const ART = {
   </svg>`,
 
   chips: `<svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
-    <path d="M62 18h76l10 128H52Z" fill="#4a86c9"/>
-    <path d="M62 18h76l2 22H60Z" fill="#2f6aa8"/>
-    <circle cx="100" cy="86" r="30" fill="#fff"/>
-    <circle cx="100" cy="86" r="24" fill="#ffd23f"/>
-    <text x="100" y="93" text-anchor="middle" font-family="Arial" font-size="16" font-weight="900" fill="#2f6aa8">CHIPS</text>
-    <g transform="translate(160,116) rotate(16)"><path d="M0 -16C13 -16 20 -5 16 8 13 18 3 21-5 16-14 10-17-2-11-10-7-15-3-16 0-16Z" fill="#f2c14e"/></g>
-    <g transform="translate(40,132) rotate(-20)"><path d="M0 -14C11 -14 17 -4 14 7 11 16 2 18-5 14-12 9-15-2-9-9-6-13-3-14 0-14Z" fill="#ffe09a"/></g>
+    <path d="M58 16h84l12 130H46Z" fill="#e63946"/>
+    <path d="M58 16h84l2 22H56Z" fill="#b71c2e"/>
+    <path d="M100 32c-18 16-26 30-19 46 5 12 17 14 24 5 9 12 21 7 23-7 2-14-8-29-28-44Z" fill="#ff8a3d"/>
+    <path d="M100 46c-9 9-13 17-9 26 4 7 11 7 14 0 6 7 12 3 12-6 0-7-7-15-17-20Z" fill="#ffd23f"/>
+    <text x="100" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#fff" transform="rotate(-4 100 106)">FUEGO</text>
+    <text x="100" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#ffe08a">CHIPS</text>
+    <path d="M56 138h88" stroke="#fff" stroke-width="3" opacity=".5"/>
+    <g transform="translate(166,120) rotate(18)"><path d="M0 -14C12 -14 18 -4 15 7 12 17 2 20-6 15-13 10-16-2-10-9-7-13-3-14 0-14Z" fill="#ff7a3d"/><path d="M-6-3Q2-9 9-3" stroke="#ffd23f" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+    <g transform="translate(36,134) rotate(-20)"><path d="M0 -13C10 -13 16 -4 13 6 10 15 2 17-5 13-11 9-14-2-8-8-5-12-2-13 0-13Z" fill="#f2c14e"/></g>
   </svg>`,
 
   calendar: `<svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
@@ -314,13 +374,13 @@ function artHTML(name) {
   const open = raw.indexOf('>') + 1;
   const close = raw.lastIndexOf('</svg>');
   const decor = `<defs>
-      <radialGradient id="${id}" cx="50%" cy="42%" r="64%">
-        <stop offset="0%" stop-color="#ffffff" stop-opacity=".96"/>
-        <stop offset="65%" stop-color="#fff0f5" stop-opacity=".7"/>
+      <radialGradient id="${id}" cx="50%" cy="42%" r="60%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity=".52"/>
+        <stop offset="65%" stop-color="#fff0f5" stop-opacity=".3"/>
         <stop offset="100%" stop-color="#ffd9e6" stop-opacity="0"/>
       </radialGradient>
     </defs>
-    <circle cx="100" cy="85" r="78" fill="url(#${id})"/>
+    <circle cx="100" cy="85" r="70" fill="url(#${id})"/>
     <path d="M26 44q1 5 5 6-4 1-5 6-1-5-5-6 4-1 5-6Z" fill="#ffd23f" opacity=".85"/>
     <path d="M174 122q1 4 4 5-3 1-4 5-1-4-4-5 3-1 4-5Z" fill="#ff6f91" opacity=".7"/>
     <circle cx="168" cy="40" r="2.5" fill="#c9b6e4" opacity=".8"/>
@@ -337,9 +397,9 @@ const GIFTS = [
   { day: 2, art: 'roses', title: 'Rosas para mi princesita', coupon: 'Rosas rosas clarito (nada de gerberas 💅)',
     message: `Las rosas rosas clarito me recuerdan a tu forma de ser: suaves, bonitas y que hacen que todo se vea mejor. Las rojas y blancas también, poquito, porque tú sí mereces todo.` },
   { day: 3, art: 'takis', title: 'Takis (muchísimos) 🌶️', coupon: 'Bolsa grande de Takis solo para ti',
-    message: `Si el amor se midiera en Takis, yo ya te gané mil veces. Los puros, con todo, y sin que me quites ninguno... bueno, sí te los doy, pero me miras feo si no me das uno.` },
+    message: `Sé que los Takis te encantan, y a mí me encanta ver cómo te los acabas. Este cupón es para una bolsa grande, puros para ti... bueno, acepto uno si me lo das con esa mirada tuya. 🌶️` },
   { day: 4, art: 'music', title: 'Your Love 🎶', coupon: 'Tu canción, escuchada juntos', song: 'yourLove',
-    message: `Aunque yo todavía no la he escuchado como tú, sé que te encanta y eso ya me basta para querer oírla contigo. Dime cuál es tu parte favorita y la pongo en repeat hasta que se me quede en el corazón. 🎶` },
+    message: `Esta es tu canción favorita y por eso también ya es mi favorita. Siempre la cantas con esa sonrisa y eso la vuelve especial. Dime cuál es tu parte preferida y la pongo en repeat contigo. 🎶` },
   { day: 5, art: 'grapes', title: 'Uvas verdes 🍇', coupon: 'Caja de uvas verdes (las tuyas, siempre)',
     message: `Tu fruta favorita. Las compré y ya venían con tu nombre... bueno, les puse tu nombre yo. Come una y piensa en que por ti hasta las uvas saben mejor.` },
   { day: 6, art: 'latte', title: 'Cajeta latte frío ☕', coupon: 'Frío, crema batida y leche de avena',
@@ -366,12 +426,12 @@ const GIFTS = [
     message: `Dulces, blancas y con coco por todas partes. Como tus abrazos, pero comestibles. Guarda una para mí, porfa.` },
   { day: 17, art: 'tea', title: 'Fuze Tea de durazno 🍑', coupon: 'Fuze Tea de durazno bien frío',
     message: `Tu bebida, tu sabor y mi excusa para sentarme contigo un rato. Con hielo, por favor. Y conmigo al lado, mejor.` },
-  { day: 18, art: 'chick', title: 'Paletas de pollito jsksjw 🐥', coupon: 'Paleta de pollito (sí, en serio)',
-    message: `No sé quién inventó esto, pero quien sea tiene muy buen gusto. Es amarillo, es pollito y te hace reír igual que la primera vez que lo dijiste. jsksjw.` },
+  { day: 18, art: 'chick', title: 'Polito Asado jsksjw 🐔', coupon: 'El palito rojo de la bolsita blanca',
+    message: `Sí, exactamente ese: el pollito rojo en su bolsita blanca que dice “Polito Asado”. No es un pollito amarillo, es ese palito que te hace reír desde que lo dijiste. jsksjw. Te compraría la bolsa completa solo por verte pedir uno.` },
   { day: 19, art: 'kirby', title: 'Kirby 🎮', coupon: 'Kirby: el favorito oficial de la casa',
     message: `Pequeño, rosa, come muchísimo y es adorable. O sea, básicamente tú en modo videojuego. Y yo soy el que te cuida, como él.` },
-  { day: 20, art: 'chips', title: 'Chips 🥔', coupon: 'Chips para la maratón de series',
-    message: `Las chips también estaban en tu lista y yo también las apunté. Con sal, con limón o las que tú quieras: contigo todo sabe mejor.` },
+  { day: 20, art: 'chips', title: 'Chips Fuego 🔥', coupon: 'Bolsa de Chips Fuego para los dos',
+    message: `Las Chips Fuego, las de verdad, las que pican enserio. No las genéricas: las tuyas. Con Takis y aguachile ya ni preguntes cuál es mi plan favorito contigo. 🔥` },
   { day: 21, art: 'calendar', title: '27 de abril de 2026 💞', coupon: 'Aniversario: todos los 27 de abril',
     message: `Un lunes normal se volvió el día en que empezó mi parte favorita de la historia. Desde ahí, todo ha sido contigo, mi nobiecita.` },
   { day: 22, art: 'letter', title: 'Nobia, nobiecita, mi niña 💌', coupon: 'Apodos exclusivos (solo para ti)',
@@ -383,10 +443,10 @@ const GIFTS = [
 ];
 
 const LIKES = [
-  ['🌶️', 'Takis'], ['🥔', 'Chips'], ['🍤', 'Aguachile'], ['🌮', 'Tacos'],
+  ['🌶️', 'Takis'], ['🔥', 'Chips Fuego'], ['🍤', 'Aguachile'], ['🌮', 'Tacos'],
   ['🍇', 'Uvas verdes'], ['🐷', 'Cerditos'], ['📺', 'The Office'], ['🎮', 'Kirby'],
   ['🎶', 'Your Love'], ['🌙', 'Luna de Zoe'], ['☕', 'Cajeta latte'], ['🍑', 'Fuze Tea durazno'],
-  ['🥥', 'Cocadas'], ['🍫', 'KitKat / Kinder / Crunch'], ['🐥', 'Paletas de pollito'], ['🌹', 'Rosas y girasoles']
+  ['🥥', 'Cocadas'], ['🍫', 'KitKat / Kinder / Crunch'], ['🐔', 'Polito Asado'], ['🌹', 'Rosas y girasoles']
 ];
 
 /* ------------------------------------------------------------
@@ -400,9 +460,14 @@ function loadStore() {
   try {
     const raw = localStorage.getItem(CONFIG.storageKey);
     const data = raw ? JSON.parse(raw) : {};
-    return { opened: Array.isArray(data.opened) ? data.opened : [], sound: !!data.sound };
+    return {
+      opened: Array.isArray(data.opened) ? data.opened : [],
+      sound: !!data.sound,
+      notify: !!data.notify,
+      lastNotify: data.lastNotify || ''
+    };
   } catch (_) {
-    return { opened: [], sound: false };
+    return { opened: [], sound: false, notify: false, lastNotify: '' };
   }
 }
 const store = loadStore();
@@ -441,6 +506,34 @@ function nextAdvent() {
     return new Date(now.getFullYear() + 1, 11, 1);
   }
   return d;
+}
+
+/* Próxima sorpresa que se desbloquea (día N de diciembre a las 00:00) */
+function nextUnlock() {
+  const now = new Date();
+  const year = now.getFullYear();
+  for (let d = 1; d <= 24; d++) {
+    const date = new Date(year, 11, d, 0, 0, 0, 0);
+    if (date > now) return { date, day: d };
+  }
+  return { date: new Date(year + 1, 11, 1, 0, 0, 0, 0), day: 1 };
+}
+
+function formatDuration(ms) {
+  const total = Math.max(0, Math.floor(ms / 1000));
+  const days = Math.floor(total / 86400);
+  const hours = Math.floor((total % 86400) / 3600);
+  const mins = Math.floor((total % 3600) / 60);
+  const secs = total % 60;
+  return `${days}d ${pad(hours)}:${pad(mins)}:${pad(secs)}`;
+}
+
+function updateLiveCountdown() {
+  const el = $('#count-live');
+  if (!el) return;
+  if (PREVIEW) { el.textContent = 'Modo prueba: todo abierto 💗'; return; }
+  const { date, day } = nextUnlock();
+  el.textContent = `Faltan ${formatDuration(date - new Date())} · sorpresa ${pad(day)}`;
 }
 
 /* ------------------------------------------------------------
@@ -529,7 +622,7 @@ function renderLetter() {
   const n = CONFIG.nicknames;
   $('#letter-body').innerHTML = `
     <p class="letter-hi">${n[0]}, ${n[3]}, ${n[2]}:</p>
-    <p>Hoy me puse a pensar en todas las cosas que me contaste que te gustan y me di cuenta de algo: me gustan todas porque son tuyas. Los takis, las chips, el aguachile, los tacos, las uvas verdes, los cerditos, The Office, Kirby, “Your Love”, “Luna de Zoe”, tu cajeta latte frío con crema batida y leche de avena, tu fuze tea de durazno, las cocadas, el KitKat, el Kinder Bueno, el Crunch Krispy y hasta esas paletas de pollito que dices jsksjw.</p>
+    <p>Hoy me puse a pensar en todas las cosas que me contaste que te gustan y me di cuenta de algo: me gustan todas porque son tuyas. Los Takis, las Chips Fuego, el aguachile, los tacos, las uvas verdes, los cerditos, The Office, Kirby, “Your Love”, “Luna de Zoe”, tu cajeta latte frío con crema batida y leche de avena, tu fuze tea de durazno, las cocadas, el KitKat, el Kinder Bueno, el Crunch Krispy y hasta ese Polito Asado que dices jsksjw.</p>
     <p>También me acordé de las flores: rosas rosas clarito, unas rojas, unas blancas, girasoles y lilis. Y de que las gerberas no entran a esta casa. Queda prohibido comprarlas, ${n[5]}.</p>
     <p>Me acuerdo del 27 de abril de 2026, ese lunes en que te volviste mi novia. Me acuerdo del 11 de junio, el día en que el mundo conoció a mi persona favorita. Y me acuerdo de cada vez que me dices ${n[1]} y se me queda la sonrisa puesta. Y en The Office, tú eres Pam y yo soy Jim: esa es la parte de la serie que me gusta más porque se parece a nosotros.</p>
     <p>Hice este calendario porque quería que tuvieras algo que se sintiera como un abrazo cada vez que lo abres. No es mucho, pero es todo lo que tengo: mi tiempo, mi cabeza y mi corazón, que ya te pertenecen desde hace rato.</p>
@@ -658,6 +751,49 @@ function updateSoundButton() {
   $('#sound-icon').textContent = store.sound ? '♫' : '♪';
 }
 
+/* ---------- Recordatorio diario a las 8 pm ---------- */
+function updateNotifyButton() {
+  const btn = $('#notify-toggle');
+  if (!btn) return;
+  if (!('Notification' in window)) { btn.hidden = true; return; }
+  btn.hidden = false;
+  const on = store.notify && Notification.permission === 'granted';
+  btn.classList.toggle('is-on', on);
+  btn.setAttribute('aria-label', on ? 'Desactivar recordatorio' : 'Activar recordatorio');
+  btn.title = on ? 'Recordatorio activo a las 8 pm' : 'Recordatorio diario a las 8 pm';
+  $('#notify-icon').textContent = on ? '🔔' : '🔕';
+}
+
+async function showReminder(test = false) {
+  const title = test ? '¡Recordatorio funcionando! 💗' : 'Tu sorpresa de hoy te espera 💗';
+  const body = test
+    ? 'A las 8 pm te avisaré para que abras la sorpresa del día.'
+    : `Mony, ${CONFIG.yourName} te tiene una sorpresa lista. ¡Abre tu calendario!`;
+  const options = { body, icon: 'icons/icon-192.png', badge: 'icons/icon-192.png', tag: 'adviento-mony' };
+  let shown = false;
+  if ('serviceWorker' in navigator) {
+    try {
+      const reg = await Promise.race([
+        navigator.serviceWorker.ready,
+        new Promise(resolve => setTimeout(() => resolve(null), 2000))
+      ]);
+      if (reg && reg.showNotification) { await reg.showNotification(title, options); shown = true; }
+    } catch (_) {}
+  }
+  if (!shown) { try { new Notification(title, options); } catch (_) {} }
+}
+
+function checkReminder() {
+  if (!store.notify || !('Notification' in window) || Notification.permission !== 'granted') return;
+  const now = new Date();
+  const today = now.toDateString();
+  if (now.getHours() === 20 && store.lastNotify !== today) {
+    store.lastNotify = today;
+    saveStore();
+    showReminder();
+  }
+}
+
 /* ---------- Ambiente ---------- */
 function buildAmbient() {
   const ambient = $('#ambient');
@@ -728,6 +864,24 @@ $('#sound-toggle').addEventListener('click', () => {
   toast(store.sound ? 'Sonido activado ♫' : 'Sonido desactivado');
 });
 
+$('#notify-toggle').addEventListener('click', async () => {
+  if (!('Notification' in window)) { toast('Tu navegador no permite notificaciones'); return; }
+  if (store.notify && Notification.permission === 'granted') {
+    store.notify = false;
+    saveStore();
+    updateNotifyButton();
+    toast('Recordatorio desactivado 🔕');
+    return;
+  }
+  const permission = await Notification.requestPermission();
+  if (permission !== 'granted') { toast('Permite las notificaciones para recibirlo 💗'); return; }
+  store.notify = true;
+  saveStore();
+  updateNotifyButton();
+  toast('Te avisaré a las 8 pm 🔔');
+  setTimeout(() => showReminder(true), 900);
+});
+
 $('#install-btn').addEventListener('click', async () => {
   if (!deferredPrompt) { toast('Usa el menú de tu navegador para instalar la app.'); return; }
   deferredPrompt.prompt();
@@ -746,7 +900,13 @@ renderCollection();
 renderLetter();
 renderStatus();
 updateSoundButton();
+updateNotifyButton();
 buildAmbient();
+
+updateLiveCountdown();
+setInterval(updateLiveCountdown, 1000);
+checkReminder();
+setInterval(checkReminder, 30000);
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

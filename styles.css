@@ -346,6 +346,14 @@ button { font: inherit; cursor: pointer; }
   color: var(--pink-deep);
   margin: 4px 0 2px;
 }
+.count-live {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--pink-deep);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 4px;
+}
 .count-detail { display: block; font-size: 0.8rem; color: var(--muted); line-height: 1.4; }
 
 /* ---------- Chips de gustos ---------- */
@@ -462,7 +470,7 @@ button { font: inherit; cursor: pointer; }
   box-shadow: 0 4px 10px rgba(157, 47, 92, 0.1);
 }
 .door-center { position: relative; z-index: 2; display: grid; place-items: center; }
-.door-center svg { width: 46px; height: 46px; filter: drop-shadow(0 3px 4px rgba(150, 30, 70, 0.14)); }
+.door-center svg { width: 62px; height: 58px; filter: drop-shadow(0 4px 6px rgba(150, 30, 70, 0.16)); }
 .door-label { position: relative; z-index: 2; margin-top: 10px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; }
 .door-check {
   position: absolute;
@@ -718,13 +726,14 @@ button { font: inherit; cursor: pointer; }
   .hero { padding-top: 30px; }
   .countdowns { grid-template-columns: 1fr; gap: 12px; }
   .count-card { display: grid; grid-template-columns: 46px 1fr; text-align: left; column-gap: 12px; padding: 16px 18px; }
-  .count-icon { grid-row: 1 / 4; margin: 0; }
+  .count-icon { grid-row: 1 / 5; margin: 0; }
   .count-value { font-size: 2rem; margin: 0; }
+  .count-live { grid-column: 2; margin-bottom: 0; }
   .count-detail { grid-column: 2; }
   .calendar-grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; }
   .door { border-radius: 16px; padding: 10px 4px 8px; }
   .door-number { width: 24px; height: 24px; top: 6px; left: 6px; font-size: 0.75rem; }
-  .door-center svg { width: 34px; height: 34px; }
+  .door-center svg { width: 48px; height: 44px; }
   .door-label { font-size: 0.62rem; margin-top: 6px; }
   .door-ribbon-v { width: 16px; }
   .door-ribbon-h { height: 16px; }

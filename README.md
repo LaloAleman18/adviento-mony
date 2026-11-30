@@ -54,9 +54,17 @@ Esto desbloquea los 24 días sin cambiar la fecha ni borrar tu progreso. **Quít
 
 ---
 
+## ¿Cómo se desbloquean los regalos?
+
+Por defecto **hay que esperar**: el regalo del día N se abre solo el **N de diciembre a las 00:00 (hora local)**. No se puede abrir antes picándole; si lo intente, aparece un aviso bonito diciéndole cuándo será. Una vez abierto, puede volver a picarle cuando quiera para releerlo.
+
+Solo con `?preview=1` se pueden abrir todos de inmediato, y es exclusivamente para que lo pruebes tú.
+
+---
+
 ## Lo que incluye
 
-- 🌸 **24 regalos** con ilustraciones SVG animadas: rosas, takis, tacos, uvas verdes, cajeta latte, girasoles, cerditos, The Office, lilis, luna de Zoe, dulces, aguachile, cocadas, fuze tea, paletas de pollito, Kirby, chips, la fecha del 27 de abril, apodos, “te amoo” y un gran final.
+- 🌸 **24 regalos** con ilustraciones SVG animadas: rosas, Takis, tacos, uvas verdes, cajeta latte, girasoles, cerditos, The Office (Pam y Jim), lilis, luna de Zoe, dulces, aguachile, cocadas, fuze tea, Polito Asado, Kirby, Chips Fuego, la fecha del 27 de abril, apodos, “te amoo” y un gran final.
 - 🔒 **Desbloqueo por fecha real**: el día N se abre el N de diciembre a las 00:00 (hora local).
 - 💾 **Progreso guardado**: los regalos abiertos se recuerdan en este dispositivo.
 - 🎟️ **Colección**: 24 sellos coleccionables que se van llenando.
@@ -64,6 +72,8 @@ Esto desbloquea los 24 días sin cambiar la fecha ni borrar tu progreso. **Quít
 - 📺 **The Office**: en el día 9 son **Pam y Jim** (con sus tazas y todo).
 - 🎵 **Botón “Escuchar juntos”** en los días de *Your Love* y *Luna de Zoe* cuando pegues los links en `CONFIG.songs`.
 - 🥹 **Nosotros**: línea de tiempo (27 abril, 11 junio, adviento) y chips de cosas que le encantan.
+- ⏱️ **Contador en vivo**: días, horas, minutos y segundos para la próxima sorpresa (se actualiza cada segundo).
+- 🔔 **Recordatorio diario a las 8 pm**: botón con campana en la barra superior. Pide permiso y avisa una vez al día mientras la app esté abierta (limitación de los navegadores: no pueden notificar con la app cerrada).
 - 🔊 **Sonido opcional**: campanitas generadas con Web Audio (sin archivos de audio).
 - ✨ **Confeti, pétalos flotantes, corazones y destellos**.
 - 📱 **Responsive** y accesible (teclado, `prefers-reduced-motion`, etiquetas ARIA).
