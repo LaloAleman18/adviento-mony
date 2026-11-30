@@ -20,9 +20,19 @@ python -m http.server 8000
 ```
 Entra desde tu celular (misma red Wi-Fi) a `http://TU-IP:8000`.
 
-**B) Subirlo a internet (gratis)**
-- Arrastra esta carpeta a [Netlify Drop](https://app.netlify.com/drop), o
-- Crea un repo en GitHub y activa GitHub Pages.
+**B) Ya está publicado en GitHub Pages (gratis) 🎉**
+
+**URL:** https://laloaleman18.github.io/adviento-mony/
+
+Para probar todas las sorpresas: https://laloaleman18.github.io/adviento-mony/?preview=1
+
+Cuando hagas cambios, súbelos con:
+
+```bash
+git add -A && git commit -m "cambios" && git push
+```
+
+GitHub Pages se actualiza solo en un minuto. (El repo es público: es necesario para que Page sea gratis.)
 
 Con HTTPS ya podrás instalarlo:
 
@@ -50,7 +60,9 @@ Esto desbloquea los 24 días sin cambiar la fecha ni borrar tu progreso. **Quít
 - 🔒 **Desbloqueo por fecha real**: el día N se abre el N de diciembre a las 00:00 (hora local).
 - 💾 **Progreso guardado**: los regalos abiertos se recuerdan en este dispositivo.
 - 🎟️ **Colección**: 24 sellos coleccionables que se van llenando.
-- 💌 **Carta personal** con todos sus gustos y apodos.
+- 💌 **Carta personal** firmada por **Lalo**, con todos sus gustos y apodos.
+- 📺 **The Office**: en el día 9 son **Pam y Jim** (con sus tazas y todo).
+- 🎵 **Botón “Escuchar juntos”** en los días de *Your Love* y *Luna de Zoe* cuando pegues los links en `CONFIG.songs`.
 - 🥹 **Nosotros**: línea de tiempo (27 abril, 11 junio, adviento) y chips de cosas que le encantan.
 - 🔊 **Sonido opcional**: campanitas generadas con Web Audio (sin archivos de audio).
 - ✨ **Confeti, pétalos flotantes, corazones y destellos**.
@@ -64,7 +76,7 @@ Esto desbloquea los 24 días sin cambiar la fecha ni borrar tu progreso. **Quít
 Todo lo editable está al inicio de `app.js`:
 
 - `CONFIG.herName` → el nombre (por defecto “Mony”).
-- `CONFIG.yourName` → **pon tu nombre** para la firma de la carta.
+- `CONFIG.yourName` → tu nombre (ya está puesto **Lalo**).
 - `CONFIG.nicknames` → los apodos.
 - `GIFTS` → título, mensaje y cupón de cada día.
 - `LIKES` → los chips de cosas que le gustan.
