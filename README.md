@@ -37,7 +37,16 @@ GitHub Pages se actualiza solo en un minuto. (El repo es público: es necesario 
 Con HTTPS ya podrás instalarlo:
 
 - **Android / Chrome:** menú ⋮ → *Instalar aplicación* (o el botón “Instalar app” arriba).
-- **iPhone / Safari:** botón Compartir → *Agregar a pantalla de inicio*.
+
+### iPhone (paso a paso)
+
+1. Abre el link **en Safari**. Si te llegó por WhatsApp, toca `⋯` → *Abrir en Safari* (no funciona desde el navegador interno de WhatsApp ni desde Chrome).
+2. Toca el botón **Compartir** (un cuadrito con una flecha apuntando arriba; abajo en la pantalla).
+3. Desliza hacia abajo en el menú y elige **“Agregar a pantalla de inicio”**.
+4. Confirma **Agregar**. Ya aparece el icono *Adviento Mony* en la pantalla de inicio.
+5. **Ábrelo desde ese icono** (no desde Safari) para que funcione como app y offline.
+
+Dentro de la web aparece un recordatorio rosado con estos pasos cuando se abre desde un iPhone. Para las notificaciones, abre la app desde la pantalla de inicio y toca la 🔔; si no pide permiso, ve a *Ajustes → Notificaciones → Adviento Mony* y actívalas. Recuerda: el aviso de las 8 pm solo suena mientras la app esté abierta.
 
 ---
 
